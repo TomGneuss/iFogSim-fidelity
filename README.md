@@ -1,48 +1,41 @@
-# iFogSim2 (The New Version)
-A Toolkit for Modeling and Simulation of Resource Management Techniques in Internet of Things, Edge and Fog Computing Environments with the following new features:
- * Mobility-support and Migration Management
-   * Supporting real mobility datasets
-   * Implementing different random mobility models 
- * Microservice Orchestration
- * Dynamic Distributed Clustering
- * Any Combinations of Above-mentioned Features
- * Full Compatibility with the Latest Version of the CloudSim (i.e., (https://github.com/Cloudslab/cloudsim/releases)) and [Previous iFogSim Version](https://github.com/Cloudslab/iFogSim1) and Tutorials
-
-iFogSim2 currently encompasses several new usecases such as:
- * Audio Translation Scenario
- * Healthcare Scenario
- * Crowd-sensing Scenario
-
-# How to run iFogSim2 ?
-* Eclipse IDE:
-  * Create a Java project
-  * Inside the project directory, initialize an empty Git repository with the following command:
-  ```
-  git init
-  ```
-  * Add the Git repository of iFogSim2 as the `origin` remote:
-  ```
-  git remote add origin https://github.com/Cloudslab/iFogSim
-  ```
-  * Pull the contents of the repository to your machine:
-  ```
-  git pull origin main
-  ```
-  * Include the JARs to your project  
-  * Run the example files (e.g. TranslationServiceFog_Clustering.java, CrowdSensing_Microservices_RandomMobility_Clustering.java) to get started
-
-* IntelliJ IDEA:
-  * Clone the iFogSim2 Git repository to desired folder:
-  ```
-  git clone https://github.com/Cloudslab/iFogSim
-  ```
-  * Select "project from existing resources" from the "File" drop-down menu
-  * Verify the Java version
-  * Verify the external libraries in the "JARs" Folder are added to the project
-  * Run the example files (e.g. TranslationServiceFog_Clustering.java, CrowdSensing_Microservices_RandomMobility_Clustering.java) to get started
+# iFogSim2-fidelity
+A Toolkit for Modeling and Simulation of Resource Management Techniques in Internet of Things, Edge and Fog Computing Environments with the following customizations:
+* hardware state (e.g., CPU utilization, RAM usage) of real-world edge devices can be integrated into the simulation with periodic live updates
 
 
-# References
- * Redowan Mahmud, Samodha Pallewatta, Mohammad Goudarzi, and Rajkumar Buyya, <A href="https://arxiv.org/abs/2109.05636">iFogSim2: An Extended iFogSim Simulator for Mobility, Clustering, and Microservice Management in Edge and Fog Computing Environments</A>, Journal of Systems and Software (JSS), Volume 190, Pages: 1-17, ISSN:0164-1212, Elsevier Press, Amsterdam, The Netherlands, August 2022.
- * Harshit Gupta, Amir Vahid Dastjerdi , Soumya K. Ghosh, and Rajkumar Buyya, <A href="http://www.buyya.com/papers/iFogSim.pdf">iFogSim: A Toolkit for Modeling and Simulation of Resource Management Techniques in Internet of Things, Edge and Fog Computing Environments</A>, Software: Practice and Experience (SPE), Volume 47, Issue 9, Pages: 1275-1296, ISSN: 0038-0644, Wiley Press, New York, USA, September 2017.
- * Redowan Mahmud and Rajkumar Buyya, <A href="http://www.buyya.com/papers/iFogSim-Tut.pdf">Modelling and Simulation of Fog and Edge Computing Environments using iFogSim Toolkit</A>, Fog and Edge Computing: Principles and Paradigms, R. Buyya and S. Srirama (eds), 433-466pp, ISBN: 978-111-95-2498-4, Wiley Press, New York, USA, January 2019.
+# How to Install and Run iFogSim2 in IntelliJ IDEA (with a Dev Container)
+
+Setting up **iFogSim2** inside a Dev Container gives you a clean, repeatable environment so you do not have to install or juggle Java dependencies directly on your host machine. Follow the steps in order—starting outside the container in IntelliJ, then finishing the project setup inside the container.
+
+---
+
+## How to Install
+
+### Part 1: Launch the Dev Container from IntelliJ (Host / Outside Dev Container)
+
+1. **Start the container:** Open the project in IntelliJ IDEA (outside the Dev Container), right-click `.devcontainer/devcontainer.json` in the Project tool window, and select **Dev Containers -> Create Dev Container and Mount Sources**.
+2. **Wait for setup to finish:** IntelliJ will build or pull the container environment, mount your source code into it, and run any container creation commands. Once the IDE reopens connected to the Dev Container, move on to Part 2.
+
+### Part 2: Configure SDK, Libraries, and Modules (Inside Dev Container)
+
+Once IntelliJ is running inside the Dev Container, open **Project Structure** (`Ctrl+Alt+Shift+S` on Windows/Linux, or `Cmd+;` on macOS) and complete these three checks:
+
+1. **Select the Project SDK:**
+   * Go to **Project Structure -> Project**.
+   * Under **SDK**, choose one of the JDKs detected inside the Dev Container. This tells IntelliJ which Java compiler and runtime inside the container to use for your project.
+2. **Verify the Libraries:**
+   * Go to **Project Structure -> Libraries**.
+   * Check that **`commons-math3-3.5`** and **`jars`** are listed here. These entries provide the external dependencies (including `commons-math3-3.5` and the JARs from your `jars` directory) that iFogSim2 and CloudSim need to compile and run. If either is missing, add it from your project's libraries/JARs folder before continuing.
+3. **Configure the Module and Attach Libraries:**
+   * Go to **Project Structure -> Modules**.
+   * Open the module's **Sources** tab and select your **project root** as the module root. Verify your source folder, such as `src`, is recognized as a Sources Root so `.java` files compile properly).
+   * Open the module's **Dependencies** tab and make sure **`commons-math3-3.5`** and **`jars`** are added as module dependencies (for example, via **+ -> Library**), then click **Apply** and **OK**.
+
+---
+
+## How to Run an Example
+
+### Classical iFogSim2 Example
+
+1. **Open a sample simulation class:** In the Project view, browse to an example file that contains a `main` method—for example: `src/org/fog/test/perfeval/TranslationServiceFog_Clustering.java`
+2. **Run the simulation:** Click the **green play arrow** in the left gutter next to the class declaration or `public static void main(String[] args)` method, then select **Run**. IntelliJ will compile the project using your configured SDK and libraries and print the simulation output to the **Run** console at the bottom of the window.
