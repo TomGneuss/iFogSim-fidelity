@@ -6,3 +6,5 @@ bin/
 out/
 *.iml
 .idea/
+.aider*
+.env
