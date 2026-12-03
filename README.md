@@ -28,7 +28,7 @@ Once IntelliJ is running inside the Dev Container, open **Project Structure** (`
    * Check that **`commons-math3-3.5`** and **`jars`** are listed here. These entries provide the external dependencies (including `commons-math3-3.5` and the JARs from your `jars` directory) that iFogSim2 and CloudSim need to compile and run. If either is missing, add it from your project's libraries/JARs folder before continuing.
 3. **Configure the Module and Attach Libraries:**
    * Go to **Project Structure -> Modules**.
-   * Open the module's **Sources** tab and select your **project root** as the module root. Verify your source folder, such as `src`, is recognized as a Sources Root so `.java` files compile properly).
+   * Open the module's **Sources** tab and select your **project root** as the module root. Verify your source folder, such as `src/main/java`, is recognized as a Sources Root so `.java` files compile properly). Also verify that `src/test/java` is marked as test sources root.
    * Open the module's **Dependencies** tab and make sure **`commons-math3-3.5`** and **`jars`** are added as module dependencies (for example, via **+ -> Library**), then click **Apply** and **OK**.
 
 ---
@@ -37,5 +37,5 @@ Once IntelliJ is running inside the Dev Container, open **Project Structure** (`
 
 ### Classical iFogSim2 Example
 
-1. **Open a sample simulation class:** In the Project view, browse to an example file that contains a `main` method—for example: `src/org/fog/test/perfeval/TranslationServiceFog_Clustering.java`
+1. **Open a sample simulation class:** In the Project view, browse to an example file that contains a `main()` method—for example: `src/main/java/org/fog/test/perfeval/TranslationServiceFog_Clustering.java`
 2. **Run the simulation:** Click the **green play arrow** in the left gutter next to the class declaration or `public static void main(String[] args)` method, then select **Run**. IntelliJ will compile the project using your configured SDK and libraries and print the simulation output to the **Run** console at the bottom of the window.
