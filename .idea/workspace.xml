@@ -5,7 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d9dd0b5d-487c-4680-a57f-434d3aedd814" name="Changes" comment="git ignote updated and files are ready to merge">
+      <change afterPath="$PROJECT_DIR$/src/test/java/de.tg_19.research.provisioners/RamProvisionerBubbleTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.devcontainer/devcontainer.json" beforeDir="false" afterPath="$PROJECT_DIR$/.devcontainer/devcontainer.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/tg_19/research/provisioners/RamProvisionerBubble.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/de/tg_19/research/provisioners/RamProvisionerBubble.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,23 +40,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0017848280703698" />
-      <entry key="MS500" value="1.2981925471919809" />
-      <entry key="S2" value="2.380053970625305" />
-      <entry key="S5" value="4.982124891039847" />
-      <entry key="S10" value="9.583811396291523" />
-      <entry key="S30" value="20.228697142604826" />
-      <entry key="S60" value="27.564685192969893" />
-      <entry key="M2" value="34.302308457683715" />
-      <entry key="M5" value="40.4652404800234" />
-      <entry key="M10" value="43.05955557047535" />
-      <entry key="M15" value="43.99857179292399" />
-      <entry key="M30" value="44.97800494218586" />
-      <entry key="H1" value="45.48354351453724" />
-      <entry key="H2" value="45.740389258135906" />
-      <entry key="H4" value="45.86984675745995" />
-      <entry key="D1" value="45.97825928544546" />
-      <entry key="W1" value="45.996892993185455" />
+      <entry key="MS100" value="1.1552400456301115" />
+      <entry key="MS500" value="1.8940976921719188" />
+      <entry key="S2" value="3.1681946621783554" />
+      <entry key="S5" value="5.799756400192182" />
+      <entry key="S10" value="10.406770566205164" />
+      <entry key="S30" value="21.10336124377495" />
+      <entry key="S60" value="28.47915786710029" />
+      <entry key="M2" value="35.2490507484608" />
+      <entry key="M5" value="41.44009825799782" />
+      <entry key="M10" value="44.0461764194984" />
+      <entry key="M15" value="44.98945737739097" />
+      <entry key="M30" value="45.973346047103185" />
+      <entry key="H1" value="46.481187823737976" />
+      <entry key="H2" value="46.73920474610151" />
+      <entry key="H4" value="46.86925282135506" />
+      <entry key="D1" value="46.97816006159983" />
+      <entry key="W1" value="46.996878812592584" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -74,23 +78,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9543265482947074" />
-      <entry key="MS500" value="1.285268787874461" />
-      <entry key="S2" value="2.374029515403448" />
-      <entry key="S5" value="4.97695004699813" />
-      <entry key="S10" value="9.578501176945894" />
-      <entry key="S30" value="20.224671434446375" />
-      <entry key="S60" value="27.561831337453373" />
-      <entry key="M2" value="34.30047434122286" />
-      <entry key="M5" value="40.464353096642746" />
-      <entry key="M10" value="43.059079020540764" />
-      <entry key="M15" value="43.998246123285206" />
-      <entry key="M30" value="44.97783794023188" />
-      <entry key="H1" value="45.483458936044606" />
-      <entry key="H2" value="45.74034669490298" />
-      <entry key="H4" value="45.86982540676181" />
-      <entry key="D1" value="45.978255717351026" />
-      <entry key="W1" value="45.996892483220826" />
+      <entry key="MS100" value="0.3028492087645163" />
+      <entry key="MS500" value="1.5739217989278065" />
+      <entry key="S2" value="3.0736919732152055" />
+      <entry key="S5" value="5.758166418770893" />
+      <entry key="S10" value="10.383085537802502" />
+      <entry key="S30" value="21.09316453349019" />
+      <entry key="S60" value="28.473210080249462" />
+      <entry key="M2" value="35.245666881246365" />
+      <entry key="M5" value="41.438590097106946" />
+      <entry key="M10" value="44.04538930492918" />
+      <entry key="M15" value="44.988924622683896" />
+      <entry key="M30" value="45.973075480817165" />
+      <entry key="H1" value="46.48105145746945" />
+      <entry key="H2" value="46.73913628755731" />
+      <entry key="H4" value="46.86921852264279" />
+      <entry key="D1" value="46.97815433545302" />
+      <entry key="W1" value="46.99687799433353" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -108,6 +112,7 @@
     "Application.TwoApps.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
@@ -118,6 +123,7 @@
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "preferences.pluginManager",
     "vue.rearranger.settings.migration": "true"
   }
@@ -167,11 +173,59 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
     <configuration default="true" type="LATEX_RUN_CONFIGURATION" factoryName="LaTeX configuration factory">
       <steps>
         <latexmkCompile id="014ac6a0-dab4-49bc-8c51-64481244f5c4" />
         <pdfViewer id="4df38260-5ad9-411f-be9a-52ad5883e355" />
       </steps>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <method v="2" />
     </configuration>
     <recent_temporary>
@@ -202,6 +256,7 @@
       <workItem from="1759488130585" duration="944000" />
       <workItem from="1759489083963" duration="2798000" />
       <workItem from="1759491895284" duration="454000" />
+      <workItem from="1796304981980" duration="124000" />
     </task>
     <task id="LOCAL-00001" summary="git ignote updated and files are ready to merge">
       <option name="closed" value="true" />

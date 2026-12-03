@@ -5,6 +5,7 @@ bin/
 .project
 out/
 output/
+target/
 *.iml
 .idea/
 .aider*

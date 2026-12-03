@@ -3,16 +3,11 @@
     "image": "mcr.microsoft.com/devcontainers/base:bookworm",
     "features": {
         "ghcr.io/devcontainers/features/java:1": {
-            "version": "lts",
+            "version": "21",
             "installMaven": true,
             "installGradle": false
         },
         "ghcr.io/devcontainers/features/git:1": {}
-    },
-    "containerEnv": {
-        "JARS_DIR": "jars",
-        "SRC_DIR": "src",
-        "OUT_DIR": "out"
     },
     "postCreateCommand": "mvn compile"
 }
