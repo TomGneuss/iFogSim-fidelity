@@ -4,6 +4,7 @@ bin/
 .settings/
 .project
 out/
+output/
 *.iml
 .idea/
 .aider*
