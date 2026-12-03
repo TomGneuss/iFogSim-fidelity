@@ -68,6 +68,9 @@ public class RamProvisionerBubble extends RamProvisionerSimple {
     }
 
     public void setBlockedRam(int ram) {
+        if (ram > getRam() || ram < 0) {
+            throw new IllegalArgumentException("The blocked RAM must be >=0 and must not exceed the total RAM.");
+        }
         blockedRam = ram;
     }
 }
