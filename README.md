@@ -23,13 +23,9 @@ Once IntelliJ is running inside the Dev Container, open **Project Structure** (`
 1. **Select the Project SDK:**
    * Go to **Project Structure -> Project**.
    * Under **SDK**, choose one of the JDKs detected inside the Dev Container. This tells IntelliJ which Java compiler and runtime inside the container to use for your project.
-2. **Verify the Libraries:**
-   * Go to **Project Structure -> Libraries**.
-   * Check that **`commons-math3-3.5`** and **`jars`** are listed here. These entries provide the external dependencies (including `commons-math3-3.5` and the JARs from your `jars` directory) that iFogSim2 and CloudSim need to compile and run. If either is missing, add it from your project's libraries/JARs folder before continuing.
-3. **Configure the Module and Attach Libraries:**
+2. **Configure the Module and Attach Libraries:**
    * Go to **Project Structure -> Modules**.
    * Open the module's **Sources** tab and select your **project root** as the module root. Verify your source folder, such as `src/main/java`, is recognized as a Sources Root so `.java` files compile properly). Also verify that `src/test/java` is marked as test sources root.
-   * Open the module's **Dependencies** tab and make sure **`commons-math3-3.5`** and **`jars`** are added as module dependencies (for example, via **+ -> Library**), then click **Apply** and **OK**.
 
 ---
 

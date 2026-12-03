@@ -2,17 +2,17 @@
     "name": "iFogSim2-fidelity",
     "image": "mcr.microsoft.com/devcontainers/base:bookworm",
     "features": {
-    "ghcr.io/devcontainers/features/java:1": {
-        "version": "lts",
-        "installMaven": false,
-        "installGradle": false
-    },
-    "ghcr.io/devcontainers/features/git:1": {}
+        "ghcr.io/devcontainers/features/java:1": {
+            "version": "lts",
+            "installMaven": true,
+            "installGradle": false
+        },
+        "ghcr.io/devcontainers/features/git:1": {}
     },
     "containerEnv": {
         "JARS_DIR": "jars",
         "SRC_DIR": "src",
         "OUT_DIR": "out"
     },
-    "postCreateCommand": "mkdir -p \"$OUT_DIR\" && CP=$(find \"$JARS_DIR\" -name '*.jar' | paste -sd ':' -) && javac -d \"$OUT_DIR\" -cp \"$CP\" $(find \"$SRC_DIR\" -name '*.java')"
+    "postCreateCommand": "mvn compile"
 }
