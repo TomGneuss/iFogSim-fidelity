@@ -11,10 +11,11 @@ public class RamProvisionerBubble extends RamProvisionerSimple {
      * Blocks some arbitrary RAM for other processes which are not part of the simulation.
      * Based on the idea of a bubble sitting in RAM that increases the pressure on the system.
      */
-    private Integer blockedRam = 0;
+    protected Integer blockedRam = 0;
 
     /**
-     * Creates the new RamProvisioner.
+     * Creates the RamProvisionerBubble.
+     * Simulates a portion of blocked RAM.
      *
      * @param ram The total ram capacity from the host that the provisioner can allocate to VMs.
      * @pre ram>=0
